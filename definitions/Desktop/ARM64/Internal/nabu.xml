@@ -8,7 +8,7 @@
             <DriverPackageFile Path="$(mspackageroot)\components\ANYSOC\Support\Desktop\SUPPORT.DESKTOP.MOBILE_COMPONENTS\Source\Settings\Bluetooth" Name="bthdefaults.inf" ID="bthdefaults"/>
             <DriverPackageFile Path="$(mspackageroot)\components\ANYSOC\Support\Desktop\SUPPORT.DESKTOP.MOBILE_COMPONENTS\Source\Settings\USBFn" Name="usbdefaults.inf" ID="usbdefaults"/>
             <DriverPackageFile Path="$(mspackageroot)\components\ANYSOC\Hardware\HARDWARE.USB.FSA4480" Name="fsa4480.inf" ID="fsa4480"/>
-			<DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Drivers\Audio\Amplifier" Name="XiaomiPad5_cs35l41.inf" ID="XiaomiPad5_cs35l41"/>
+            <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Drivers\Audio\Amplifier" Name="XiaomiPad5_cs35l41.inf" ID="XiaomiPad5_cs35l41"/>
             <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Drivers\Audio\OrientationMonitor" Name="OrientationMonitor.inf" ID="OrientationMonitor"/>
             <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Drivers\Keyboard" Name="XiaomiPad5_NanosicFilter.inf" ID="XiaomiPad5_NanosicFilter"/>
 			<DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Drivers\Touch" Name="XiaomiPad5_nt36xxx.inf" ID="XiaomiPad5_nt36xxx"/>
@@ -24,7 +24,7 @@
             <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Platform\Drivers\SOC\TrEE" Name="XiaomiPad5_tree.inf" ID="XiaomiPad5_tree"/>
             <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Platform\Drivers\SOC\UART" Name="XiaomiPad5_uart.inf" ID="XiaomiPad5_uart"/>
             <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Platform\Drivers\WLAN" Name="XiaomiPad5_wlan.inf" ID="XiaomiPad5_wlan"/>
-			<DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Platform\Extensions\Audio\ACDB" Name="XiaomiPad5_acsp.inf" ID="XiaomiPad5_acsp"/>
+            <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Platform\Extensions\Audio\ACDB" Name="XiaomiPad5_acsp.inf" ID="XiaomiPad5_acsp"/>
             <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Platform\Extensions\Audio\AudMiniport" Name="XiaomiPad5_audminiext.inf" ID="XiaomiPad5_audminiext"/>
             <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Platform\Extensions\Audio\Device" Name="XiaomiPad5_auddevext.inf" ID="XiaomiPad5_auddevext"/>
             <DriverPackageFile Path="$(mspackageroot)\components\Devices\Nabu\Platform\Extensions\Bluetooth" Name="XiaomiPad5_btext.inf" ID="XiaomiPad5_btext"/>
@@ -120,6 +120,7 @@
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Extensions\Audio\ListenSoundModel\Calibration" Name="QCListenSM_swc_ext8150.inf" ID="QCListenSM_swc_ext8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Extensions\Audio\ListenSoundModel\ComponentExtension" Name="QCListenSM8150.inf" ID="QCListenSM8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Extensions\PMIC\Apps" Name="qcpmicappsext8150.inf" ID="qcpmicappsext8150"/>
+            <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Extensions\PowerManagement" Name="qcpepextension8150.inf" ID="qcpepextension8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Extensions\USB\DualRoleExtension" Name="qcursext.inf" ID="qcursext"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\ProvisioningPkgs" Name="qcppmsettings8150.inf" ID="qcppmsettings8150"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC8150\Settings\USBFn\Interfaces" Name="qcusbfndefaults8150.inf" ID="qcusbfndefaults8150"/>
